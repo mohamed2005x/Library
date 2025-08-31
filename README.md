@@ -1,1 +1,1 @@
-# Library
+# Library a python class code that helps in managing book libraries in which you know what books are avaible and what are borrowed and who borrowed them; each borrower has a list of book/s he or she borrowed
